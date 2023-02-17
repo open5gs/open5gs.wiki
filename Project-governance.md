@@ -1,4 +1,5 @@
 # **DRAFT**
+> This page is a draft policy. It has not been accepted or ratified but the Open5GS team.
 
 The following section is the official Open5GS policy for the processing and handling of issues. Issues in the context of this document are limited to:
 * Bug reports
