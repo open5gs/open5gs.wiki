@@ -1,6 +1,6 @@
 # Housekeeping issues
 
-On the 17th of February 2023 Open5GS project started housekeeping issues created in it's bug-tracking system
+On the 17th of February 2023 Open5GS project started housekeeping issues created in the Github issue-tracking system
 
 Initially these issues will be triaged. There are several outcomes from Triage:
 
