@@ -21,6 +21,11 @@ If a bug is suspected, and there's no firm conclusion in the history of the case
 ### Label Housekeeping:FR-toreview
 Where an issue looks like it may be a useful feature, this label will be applied. Issues with this label will require further review and possible requests for refinement before being formally submitted and added to a project/milestone.
 
+## Direct issue closure
+An issue will be directly closed if:
+1. The issue does not relate to Open5GS (A number of Kamailio/IMS questions)
+2. The issue is not well-formed or understandable.
+
 ## Follow-up actions
 1. Close issues flagged for closure
 2. Setup github actions to flag and manage stale issues
