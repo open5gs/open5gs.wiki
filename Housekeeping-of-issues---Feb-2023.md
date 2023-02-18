@@ -7,7 +7,7 @@ Initially these issues will be triaged. There are several outcomes from Triage:
 * Issue is a feature request to review (Housekeeping:FR-toreview)
 * Issue should be a discussion (Housekeeping:Discussion)
 
-The goal of this exercise is to re-establish the issues area of Github as the project task tracking and management functions for the project. At present Open5GS issues section on Github is the go-to place for technical support and issues unrelated to to project management. Support and discussions should be undertaken in the projects (discussion area)[https://github.com/open5gs/open5gs/discussions]
+The goal of this exercise is to re-establish the issues area of Github as the project task tracking and management functions for the project. At present Open5GS issues section on Github is the go-to place for technical support and issues unrelated to to project management. Support and discussions should be undertaken in the projects [discussions area](https://github.com/open5gs/open5gs/discussions)
 
 ## Labelling of issues
 
