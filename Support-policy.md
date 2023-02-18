@@ -1,4 +1,4 @@
-As per #1021
+As per [issue #1021](https://github.com/open5gs/open5gs/discussions/1021)
 
 > Dear Community People,
 
