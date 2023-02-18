@@ -7,13 +7,15 @@ Initially these issues will be triaged. There are several outcomes from Triage:
 * Issue is a feature request to review (Housekeeping:FR-toreview)
 * Issue should be a discussion (Housekeeping:Discussion)
 
+The goal of this exercise is to re-establish the issues area of Github as the project task tracking and management functions for the project. At present Open5GS issues section on Github is the go-to place for technical support and issues unrelated to to project management. Support and discussions should be undertaken in the projects (discussion area)[https://github.com/open5gs/open5gs/discussions]
+
 ## Labelling of issues
 
 ### Label Housekeeping:Discussion
 This label will be applied to issues that may be more appropriate in the context of a discussion. These are potentially feasibility issues, protocol semantic discussions, show-and-tell stories and successes, or feature requests that may require discussion before submission as a well-formed FR. This is not an exhaustive list however
 
 ### Label Housekeeping:ToClose
-This label will be applied to issues that have not had any significant activity in some time or have clearly been resolved and now require closing. Issues with this label will be closed using bulk closure tooling.
+This label will be applied to issues that have not had any significant activity in some time or have clearly been resolved and now require closing. Issues with this label will be closed using bulk closure tooling. Additionally, any issues which are clearly not bugs, or feature requests
 
 ### Label Housekeeping:BugToReview
 If a bug is suspected, and there's no firm conclusion in the history of the case, then this label will be applied. Bugs under this label will require review before closure.
