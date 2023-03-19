@@ -40,7 +40,7 @@ name: Mark stale issues and pull requests
 
 on:
   schedule:
-  - cron: '40 18 * * *'
+  - cron: '55 12 * * *'
 
 jobs:
   stale:
@@ -53,15 +53,16 @@ jobs:
     steps:
     - uses: actions/stale@v5
       with:
+        # DEBUG Only at first...
         debug-only: true
-        operations-per-run: 100
-
+        operations-per-run: 50
+        enable-statistics: true
         remove-stale-when-updated: true
-        exempt-issue-labels: 'status: accepted,status: blocked,status: needs planning, Help Wanted'
+        exempt-issue-labels: 'status:accepted,status:blocked,status:more-info-needed,status:milestone-required,Help Wanted'
         exempt-all-milestones: true
-
-        days-before-stale: 60
         stale-issue-label: 'Housekeeping:ToClose'
+        
+        days-before-stale: 60
         stale-issue-message: >
           This issue has been marked as stale because there has been no recent activity on it. If there is
           no further activity, it will be closed. The Open5GS team is a small but dedicated team with limited 
@@ -80,6 +81,6 @@ jobs:
           and reduce the amount of noise. Please do not comment any further. The Open5GS Team may choose to
           re-open this issue if necessary.
         close-pr-message: >
-          This PR has been closed due to an absence of activity.  
+          This PR has been closed due to an absence of activity. 
 ```
 
