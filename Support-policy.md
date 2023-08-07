@@ -4,7 +4,7 @@ As per [issue #1021](https://github.com/open5gs/open5gs/discussions/1021)
 
 > From a while ago I have not been able to answer all of the problems posted on the [issues](https://github.com/open5gs/open5gs/issues) or [discussion](https://github.com/open5gs/open5gs/discussions). It seems to be difficult with my current ability. So I would just like to clarify this part.
 
-> From now on, technical support will be provided only for the following items.
+> From now on, support will be provided only for the following items.
 
 > 1. If I suspect a bug in Open5GS
 > 1. If I don't need a lot of time to figure out the problem.
